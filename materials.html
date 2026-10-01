@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>字帖与材料 - 朝夕学堂</title>
+    <meta name="keywords" content="朝夕学堂,书法学习,线下工作室,成人五体八法,少儿家庭陪跑">
+    <meta name="description" content="纸质字帖第一册已印好，可以独立销售，售价物流售后待确认，咨询购买。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: '#2D2926',
+                        red: '#A63C24',
+                        paper: '#F8F5F0',
+                        text: '#333333',
+                        light: '#666666',
+                    },
+                    fontFamily: {
+                        sans: ['PingFang SC', 'Microsoft YaHei', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-paper text-text font-sans pb-24 md:pb-0">
+<header class="fixed w-full top-0 z-50 bg-ink/95 text-white"><div class="container mx-auto px-4 py-3 flex justify-between items-center"><a href="index.html" class="text-2xl font-bold">朝夕学堂</a><nav aria-label="主导航" class="hidden md:flex space-x-8"><a href="index.html" class="hover:text-red transition-colors">首页</a>
+<a href="courses.html" class="hover:text-red transition-colors">学习体系</a>
+<a href="materials.html" class="hover:text-red transition-colors">字帖与材料</a>
+<a href="about.html" class="hover:text-red transition-colors">关于老师</a>
+<a href="contact.html" class="hover:text-red transition-colors">联系我们</a></nav><button id="menuBtn" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button></div><div id="mobileMenu" class="hidden md:hidden bg-ink"><nav aria-label="移动导航" class="container mx-auto px-4 py-2 flex flex-col space-y-3"><a href="index.html" class="py-2 hover:text-red transition-colors">首页</a>
+<a href="courses.html" class="py-2 hover:text-red transition-colors">学习体系</a>
+<a href="materials.html" class="py-2 hover:text-red transition-colors">字帖与材料</a>
+<a href="about.html" class="py-2 hover:text-red transition-colors">关于老师</a>
+<a href="contact.html" class="py-2 hover:text-red transition-colors">联系我们</a></nav></div></header><main class="pt-24 md:pt-32"><section class="bg-ink text-white py-12"><div class="container mx-auto px-4"><h1 class="text-4xl md:text-5xl font-bold mb-6">字帖与材料</h1><p class="text-lg leading-relaxed">练习材料与陪跑服务分别说明，不把单买字帖等同于购买指导服务。</p></div></section><section class="py-12 bg-white"><div class="container mx-auto px-4"><h2 class="text-3xl font-bold text-ink mb-8">纸质字帖第一册</h2><p class="text-lg">第一册已印好，可以独立销售。适用于成人学习路径中的字帖临写环节；具体内容、适用基础与使用方式，请咨询确认。</p><p class="mt-4">售价、运费及是否包邮、发货时效、退换规则待定。当前没有支付链接，请先咨询购买信息。</p><p class="mt-4">单买字帖不默认包含陪跑、点评与持续答疑；是否提供成人课程选配套餐待定。</p><a href="contact.html" class="inline-block bg-red hover:bg-red/90 text-white py-3 px-6 rounded-lg font-bold my-4">咨询购买</a></div></section><section class="py-12 bg-white"><div class="container mx-auto px-4"><h2 class="text-3xl font-bold text-ink mb-8">电子材料</h2><p>成人笔法入门讲义PDF与少儿电子字帖PDF已完成。是否单独销售、价格及下载打印权限待定，当前不开放完整电子材料购买或免费领取入口。</p><a href="adult.html" class="inline-block bg-red hover:bg-red/90 text-white py-3 px-6 rounded-lg font-bold my-4">成人学习方案</a><a href="family.html" class="inline-block bg-red hover:bg-red/90 text-white py-3 px-6 rounded-lg font-bold my-4">家庭陪跑方案</a></div></section></main><footer class="bg-ink text-white py-8"><div class="container mx-auto px-4 text-center"><p class="font-bold text-xl mb-2">朝夕学堂 · 书法学习与练习指导</p><p class="text-gray-300 mb-4">线下工作室 / 成人五体八法 / 少儿家庭陪跑</p><p>上海市浦东新区远东大厦（第一八佰伴旁）</p><p class="my-4"><a href="tel:15300542701">咨询电话：15300542701</a> · <a href="contact.html">微信与社交平台二维码</a></p><p>© 朝夕学堂 版权所有</p></div></footer><div class="fixed bottom-0 left-0 w-full md:hidden bg-ink text-white py-3 z-40"><div class="grid grid-cols-2 gap-2 px-4"><a href="tel:15300542701" class="bg-red font-bold py-2 rounded-lg text-center">电话咨询</a><a href="contact.html" class="border border-white font-bold py-2 rounded-lg text-center">咨询学习方案</a></div></div><script>const menuBtn=document.getElementById('menuBtn');const mobileMenu=document.getElementById('mobileMenu');menuBtn.addEventListener('click',()=>{const hidden=mobileMenu.classList.toggle('hidden');menuBtn.setAttribute('aria-expanded',String(!hidden));});mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.classList.add('hidden');menuBtn.setAttribute('aria-expanded','false');}));</script></body></html>

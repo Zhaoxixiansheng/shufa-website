@@ -1,49 +1,46 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>预约体验 - 朝夕学堂</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      colors: {
-        ink: '#2D2926',
-        red: '#A63C24',
-        paper: '#F8F5F0',
-        text: '#333333',
-        light: '#666666'
-      }
-    }
-  }
-}
-</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>预约线下到店体验 - 朝夕学堂</title>
+    <meta name="keywords" content="朝夕学堂,书法学习,线下工作室,成人五体八法,少儿家庭陪跑">
+    <meta name="description" content="仅用于线下到店体验预约，官网基础价98元，提交后由老师联系确认。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: '#2D2926',
+                        red: '#A63C24',
+                        paper: '#F8F5F0',
+                        text: '#333333',
+                        light: '#666666',
+                    },
+                    fontFamily: {
+                        sans: ['PingFang SC', 'Microsoft YaHei', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
 </head>
-<body class="bg-paper text-text">
-
-<header class="fixed w-full top-0 z-50 bg-ink/95 text-white">
-  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
-    <a href="index.html" class="text-2xl font-bold">朝夕学堂</a>
-    <nav class="hidden md:flex space-x-8">
-      <a href="index.html" class="hover:text-red">首页</a>
-      <a href="about.html" class="hover:text-red">关于我们</a>
-      <a href="courses.html" class="hover:text-red">课程体系</a>
-      <a href="price.html" class="hover:text-red">收费标准</a>
-      <a href="works.html" class="hover:text-red">教学成果</a>
-      <a href="booking.html" class="text-red">预约体验</a>
-      <a href="contact.html" class="hover:text-red">联系我们</a>
-    </nav>
-  </div>
-</header>
-
-<section class="pt-28 pb-20">
+<body class="bg-paper text-text font-sans pb-24 md:pb-0">
+<header class="fixed w-full top-0 z-50 bg-ink/95 text-white"><div class="container mx-auto px-4 py-3 flex justify-between items-center"><a href="index.html" class="text-2xl font-bold">朝夕学堂</a><nav aria-label="主导航" class="hidden md:flex space-x-8"><a href="index.html" class="hover:text-red transition-colors">首页</a>
+<a href="courses.html" class="hover:text-red transition-colors">学习体系</a>
+<a href="materials.html" class="hover:text-red transition-colors">字帖与材料</a>
+<a href="about.html" class="hover:text-red transition-colors">关于老师</a>
+<a href="contact.html" class="hover:text-red transition-colors">联系我们</a></nav><button id="menuBtn" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button></div><div id="mobileMenu" class="hidden md:hidden bg-ink"><nav aria-label="移动导航" class="container mx-auto px-4 py-2 flex flex-col space-y-3"><a href="index.html" class="py-2 hover:text-red transition-colors">首页</a>
+<a href="courses.html" class="py-2 hover:text-red transition-colors">学习体系</a>
+<a href="materials.html" class="py-2 hover:text-red transition-colors">字帖与材料</a>
+<a href="about.html" class="py-2 hover:text-red transition-colors">关于老师</a>
+<a href="contact.html" class="py-2 hover:text-red transition-colors">联系我们</a></nav></div></header><main class="pt-24 md:pt-32"><section class="py-12">
   <div class="container mx-auto px-4">
     <div class="text-center mb-10">
-      <h1 class="text-4xl font-bold text-ink mb-2">预约体验课</h1>
-      <p class="text-light">专业书法老师一对一体检，免费测评书写问题</p>
+      <h1 class="text-4xl font-bold text-ink mb-2">预约线下到店体验课</h1>
+      <p class="text-light">线下新客体验官网基础价98元，包含90分钟课堂、书写测评与练习建议；提交预约不是付款，时间与规则由老师联系确认。</p>
     </div>
 
     <div class="max-w-xl mx-auto bg-white p-8 rounded-xl shadow">
@@ -83,19 +80,9 @@ tailwind.config = {
         </div>
 
         <button type="submit" class="w-full bg-red hover:bg-red/90 text-white font-bold py-3 px-6 rounded-lg transition-colors">
-          提交预约 · 免费体验
+          提交线下体验预约
         </button>
       </form>
     </div>
   </div>
-</section>
-
-<footer class="bg-ink text-white py-6">
-  <div class="container mx-auto px-4 text-center text-sm">
-    <p>© 2026 朝夕学堂 版权所有</p>
-    <p>地址：上海市浦东新区远东大厦（第一八佰伴旁）｜电话：15300542701</p>
-  </div>
-</footer>
-
-</body>
-</html>
+</section></main><footer class="bg-ink text-white py-8"><div class="container mx-auto px-4 text-center"><p class="font-bold text-xl mb-2">朝夕学堂 · 书法学习与练习指导</p><p class="text-gray-300 mb-4">线下工作室 / 成人五体八法 / 少儿家庭陪跑</p><p>上海市浦东新区远东大厦（第一八佰伴旁）</p><p class="my-4"><a href="tel:15300542701">咨询电话：15300542701</a> · <a href="contact.html">微信与社交平台二维码</a></p><p>© 朝夕学堂 版权所有</p></div></footer><div class="fixed bottom-0 left-0 w-full md:hidden bg-ink text-white py-3 z-40"><div class="grid grid-cols-2 gap-2 px-4"><a href="tel:15300542701" class="bg-red font-bold py-2 rounded-lg text-center">电话咨询</a><a href="contact.html" class="border border-white font-bold py-2 rounded-lg text-center">咨询学习方案</a></div></div><script>const menuBtn=document.getElementById('menuBtn');const mobileMenu=document.getElementById('mobileMenu');menuBtn.addEventListener('click',()=>{const hidden=mobileMenu.classList.toggle('hidden');menuBtn.setAttribute('aria-expanded',String(!hidden));});mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.classList.add('hidden');menuBtn.setAttribute('aria-expanded','false');}));</script></body></html>

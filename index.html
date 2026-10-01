@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>朝夕学堂 | 上海八佰伴书法班 | 浦东少儿练字培训</title>
-    <meta name="keywords" content="上海八佰伴书法班,浦东少儿练字,小学生硬笔书法,少儿硬笔课程,硬笔临古">
-    <meta name="description" content="朝夕学堂位于上海浦东八佰伴旁远东大厦，专注6人精品硬笔书法小班，4阶系统学习基础笔画、笔画变化、偏旁部件、结构章法与硬笔临古，咨询电话：15300542701">
+    <title>书法学习与练习指导 - 朝夕学堂</title>
+    <meta name="keywords" content="朝夕学堂,书法学习,线下工作室,成人五体八法,少儿家庭陪跑">
+    <meta name="description" content="朝夕学堂：线下工作室、成人五体八法与少儿家庭陪跑，按学习场景选择材料与指导。">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script>
+        window.tailwind = window.tailwind || {};
         tailwind.config = {
             theme: {
                 extend: {
@@ -26,211 +27,58 @@
             }
         }
     </script>
-    <style type="text/tailwindcss">
-        @layer utilities {
-            .content-auto { content-visibility: auto; }
-            .text-shadow { text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
-        }
+    <style>
+        /* Homepage essentials remain usable without CDN styles. */
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #F8F5F0; color: #333; font-family: 'PingFang SC','Microsoft YaHei',sans-serif; line-height: 1.65; padding-bottom: 88px; }
+        a { color: inherit; text-decoration: none; }
+        img { display: block; max-width: 100%; height: auto; }
+        h1,h2,p { margin-top: 0; }
+        body .container { width: 100%; max-width: 1160px; margin-inline: auto; padding-inline: 24px; }
+        .hidden { display: none; }
+        header { position: fixed; inset: 0 0 auto; z-index: 50; background: #2D2926; color: white; }
+        header > .container { display: flex; justify-content: space-between; align-items: center; padding-block: 12px; }
+        header a, footer a { display: inline-flex; align-items: center; min-height: 44px; }
+        header > .container > a { font-size: 24px; font-weight: 700; }
+        header > .container > nav { display: none; gap: 24px; }
+        #menuBtn { width: 44px; height: 44px; border: 1px solid #ffffff70; border-radius: 8px; background: transparent; color: white; font-size: 24px; }
+        #menuBtn::before { content: '☰'; }
+        #menuBtn i { display: none; }
+        #mobileMenu { background: #2D2926; }
+        #mobileMenu nav { display: flex; flex-direction: column; padding-block: 8px; }
+        main { padding-top: 68px; }
+        main > section { padding-block: 48px; background: white; }
+        main > section:first-child { background: #2D2926; color: white; }
+        main > section:first-child > .container { display: grid; grid-template-columns: minmax(0,1fr) 330px; gap: 48px; align-items: center; }
+        main > section:first-child h1 { font-size: clamp(28px,3.4vw,44px); line-height: 1.35; margin-bottom: 20px; }
+        main > section:first-child p { font-size: 18px; color: #ffffffcc; margin-bottom: 0; }
+        .brand-panel { width: 100%; background: transparent; padding: 0; max-width: 290px; justify-self: center; }
+        .brand-primary { width: 100%; height: auto; }
+        .footer-brands { display: flex; justify-content: center; align-items: center; gap: 28px; margin: 0 auto 24px; } .footer-wordmark { width: 150px; height: auto; } .brand-secondary { width: 72px; height: auto; margin: 0; }
+        main > section:nth-child(2) .grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+        main > section:nth-child(2) article { min-width: 0; padding: 28px; background: #F8F5F0; border-radius: 12px; }
+        main > section:nth-child(2) article h2 { font-size: 24px; margin-bottom: 16px; }
+        main > section:nth-child(2) article p { color: #666; }
+        main > section > .container > h2 { font-size: 30px; color: #2D2926; margin-bottom: 28px; }
+        main a { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; max-width: 100%; padding: 12px 20px; margin: 16px 8px 0 0; background: #A63C24; color: white; border-radius: 8px; font-weight: 700; }
+        footer { padding-block: 32px; background: #2D2926; color: white; text-align: center; }
+        body > div.fixed { position: fixed; inset: auto 0 0; padding: 12px 16px; background: #2D2926; color: white; z-index: 40; }
+        body > div.fixed > div { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; padding: 0; }
+        body > div.fixed a { min-height: 44px; display: flex; align-items: center; justify-content: center; border: 1px solid white; border-radius: 8px; }
+        body > div.fixed a:first-child { background: #A63C24; border-color: #A63C24; }
+        a:focus-visible,button:focus-visible { outline: 3px solid #e8b36e; outline-offset: 4px; }
+        @media (min-width: 768px) { body { padding-bottom: 0; } header > .container > nav { display: flex; } #menuBtn,#mobileMenu,body > div.fixed { display: none; } }
+        @media (max-width: 900px) { header > .container > nav { gap: 14px; font-size: 14px; } main > section:first-child > .container { grid-template-columns: minmax(0,1fr) 260px; gap: 28px; } main > section:nth-child(2) article { padding: 20px; } }
+        @media (max-width: 767px) { .container { padding-inline: 20px; } main > section { padding-block: 36px; } main > section:first-child > .container { grid-template-columns: minmax(0,1fr); gap: 28px; } .brand-panel { grid-row: 1; max-width: 220px; justify-self: center; padding: 0; } .footer-brands { gap: 20px; } .footer-wordmark { width: 120px; } .brand-secondary { width: 56px; margin: 0; } main > section:nth-child(2) .grid { grid-template-columns: minmax(0,1fr); gap: 16px; } main > section:nth-child(2) article { padding: 24px; } main > section > .container > h2 { font-size: 26px; } }
     </style>
 </head>
-<body class="bg-paper text-text font-sans">
-    <!-- 顶部导航栏 -->
-    <header class="fixed w-full top-0 z-50 bg-ink/95 text-white">
-        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
-            <a href="index.html" class="text-2xl font-bold text-white">朝夕学堂</a>
-            <nav class="hidden md:flex space-x-8">
-                <a href="index.html" class="hover:text-red transition-colors">首页</a>
-                <a href="about.html" class="hover:text-red transition-colors">关于我们</a>
-                <a href="courses.html" class="hover:text-red transition-colors">课程体系</a>
-                <a href="price.html" class="hover:text-red transition-colors">收费标准</a>
-                <a href="works.html" class="hover:text-red transition-colors">教学成果</a>
-                <a href="booking.html" class="hover:text-red transition-colors">预约体验</a>
-                <a href="contact.html" class="hover:text-red transition-colors">联系我们</a>
-            </nav>
-            <button id="menuBtn" class="md:hidden text-white text-2xl"><i class="fas fa-bars"></i></button>
-        </div>
-        <div id="mobileMenu" class="hidden md:hidden bg-ink w-full">
-            <div class="container mx-auto px-4 py-2 flex flex-col space-y-3">
-                <a href="index.html" class="py-2 hover:text-red transition-colors">首页</a>
-                <a href="about.html" class="py-2 hover:text-red transition-colors">关于我们</a>
-                <a href="courses.html" class="py-2 hover:text-red transition-colors">课程体系</a>
-                <a href="price.html" class="py-2 hover:text-red transition-colors">收费标准</a>
-                <a href="works.html" class="py-2 hover:text-red transition-colors">教学成果</a>
-                <a href="booking.html" class="py-2 hover:text-red transition-colors">预约体验</a>
-                <a href="contact.html" class="py-2 hover:text-red transition-colors">联系我们</a>
-            </div>
-        </div>
-    </header>
-
-    <!-- 首屏Banner -->
-    <section class="pt-24 md:pt-32 pb-16 md:pb-24 bg-ink text-white">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
-                <div class="w-full md:w-1/2">
-                    <h1 class="text-4xl md:text-6xl font-bold mb-4 text-shadow">
-                        朝夕学堂<br>专业精品小班书法
-                    </h1>
-                    <p class="text-xl md:text-2xl mb-8 text-gray-200">
-                        严格6人封顶 · 4阶完整成长体系 · 90分钟精讲细改 · 拒绝大班流水线
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="booking.html" class="bg-red hover:bg-red/90 text-white text-lg font-bold py-3 px-8 rounded-lg text-center transition-colors">
-                            立即预约98元体验课
-                        </a>
-                        <a href="tel:15300542701" class="border-2 border-white hover:bg-white/10 text-white text-lg font-bold py-3 px-8 rounded-lg text-center transition-colors">
-                            <i class="fas fa-phone mr-2"></i>15300542701
-                        </a>
-                    </div>
-                    <p class="mt-6 text-gray-300">上海市浦东新区远东大厦（第一八佰伴旁）</p>
-                </div>
-                <div class="w-full md:w-1/2">
-                    <!-- 替换：首屏背景图 -->
-                    <img src="./assets/images/朝夕logo彩色透明底带R标.png" alt="朝夕学堂logo" class="w-full h-auto rounded-lg shadow-lg">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3大核心优势 -->
-    <section class="py-16 bg-white">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-4xl font-bold text-center text-ink mb-12">我们的核心优势</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-paper p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
-                    <div class="w-16 h-16 bg-red text-white rounded-full flex items-center justify-center text-2xl mb-6 mx-auto">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-center text-ink mb-4">6人小班 逐字精改</h3>
-                    <p class="text-light">严格6人封顶不扩班，全程主讲老师一对一批改，每个孩子的坐姿、握笔、字形都能盯到位，拒绝10人以上大班放羊式教学</p>
-                </div>
-                <div class="bg-paper p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
-                    <div class="w-16 h-16 bg-red text-white rounded-full flex items-center justify-center text-2xl mb-6 mx-auto">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-center text-ink mb-4">4阶体系 系统成长</h3>
-                    <p class="text-light">启蒙→初级→中级→高级完整进阶路径，每级30节系统课，从姿势与运笔、基础笔画，到笔画变化、偏旁部件、结构章法和硬笔临古，形成连续的学习路径</p>
-                </div>
-                <div class="bg-paper p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
-                    <div class="w-16 h-16 bg-red text-white rounded-full flex items-center justify-center text-2xl mb-6 mx-auto">
-                        <i class="fas fa-hand-holding-heart"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-center text-ink mb-4">透明收费 无隐形消费</h3>
-                    <p class="text-light">所有课程含课堂笔墨纸张耗材，课时无有效期可请假补课，未上课程全额退费无违约金，不玩套路、不捆绑销售</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 课程速览 -->
-    <section class="py-16 bg-paper">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-4xl font-bold text-center text-ink mb-12">专为上海小学生打造的书法成长体系</h2>
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
-                    <h3 class="text-xl font-bold text-ink mb-2">启蒙级（30节）</h3>
-                    <p class="text-light mb-4">幼儿园大班-1年级</p>
-                    <p class="text-sm mb-4">姿势纠正+基础笔画</p>
-                    <a href="courses.html" class="text-red font-bold hover:underline">查看详情 →</a>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
-                    <h3 class="text-xl font-bold text-ink mb-2">初级（30节）</h3>
-                    <p class="text-light mb-4">1-3年级</p>
-                    <p class="text-sm mb-4">笔画变化+常用字训练</p>
-                    <a href="courses.html" class="text-red font-bold hover:underline">查看详情 →</a>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
-                    <h3 class="text-xl font-bold text-ink mb-2">中级（30节）</h3>
-                    <p class="text-light mb-4">3-4年级</p>
-                    <p class="text-sm mb-4">常用偏旁+部件组合</p>
-                    <a href="courses.html" class="text-red font-bold hover:underline">查看详情 →</a>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow text-center">
-                    <h3 class="text-xl font-bold text-ink mb-2">高级（30节）</h3>
-                    <p class="text-light mb-4">4-6年级</p>
-                    <p class="text-sm mb-4">结构章法+硬笔临古</p>
-                    <a href="courses.html" class="text-red font-bold hover:underline">查看详情 →</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 家长反馈 -->
-    <section class="py-16 bg-white">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-4xl font-bold text-center text-ink mb-12">真实进步 家长看得见</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-paper p-6 rounded-lg shadow-md">
-                    <p class="text-light mb-4">“一年级孩子握笔一直错，大班课根本顾不过来，在朝夕学堂6人班，30节课就彻底纠正了，作业卷面工整太多了”</p>
-                    <p class="font-bold text-ink">— 一年级学员家长</p>
-                </div>
-                <div class="bg-paper p-6 rounded-lg shadow-md">
-                    <p class="text-light mb-4">“老师特别负责，每节课都给孩子逐字批改，还有课后反馈，孩子写字进步特别明显，顺利通过了写字等级考”</p>
-                    <p class="font-bold text-ink">— 二年级学员家长</p>
-                </div>
-                <div class="bg-paper p-6 rounded-lg shadow-md">
-                    <p class="text-light mb-4">“就在八佰伴旁边，接送特别方便，不搞大班流水线，孩子愿意学，也能真正学到东西，已经续报了中级班”</p>
-                    <p class="font-bold text-ink">— 三年级学员家长</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 底部CTA -->
-    <section class="py-16 bg-ink text-white">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold mb-4">98元抢新客专属体验课</h2>
-            <p class="text-xl text-gray-200 mb-8">含90分钟正式课堂+专属书写测评+个性化练字方案，耗材全包无额外收费</p>
-            <a href="booking.html" class="bg-red hover:bg-red/90 text-white text-lg font-bold py-3 px-8 rounded-lg inline-block transition-colors">
-                立即预约体验
-            </a>
-        </div>
-    </section>
-
-    <!-- 页脚 -->
-    <footer class="bg-ink text-white py-8">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-4 md:mb-0">
-                    <p class="font-bold text-xl mb-2">朝夕学堂</p>
-                    <p class="text-gray-400">© 2024 版权所有</p>
-                </div>
-                <div class="flex space-x-6 text-xl">
-                    <a href="#" class="hover:text-red transition-colors"><i class="fab fa-weixin"></i></a>
-                    <a href="#" class="hover:text-red transition-colors"><i class="fab fa-douyin"></i></a>
-                    <a href="#" class="hover:text-red transition-colors"><i class="fab fa-kuaishou"></i></a>
-                    <a href="#" class="hover:text-red transition-colors"><i class="fab fa-xiaohongshu"></i></a>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-6 pt-6 text-center text-gray-400">
-                <p>地址：上海市浦东新区远东大厦（第一八佰伴旁） | 咨询电话：15300542701</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- 悬浮按钮 -->
-    <div class="fixed bottom-0 left-0 w-full md:hidden bg-ink text-white py-3 z-40">
-        <div class="grid grid-cols-2 gap-2 px-4">
-            <a href="tel:15300542701" class="bg-red hover:bg-red/90 text-white font-bold py-2 rounded-lg text-center">
-                <i class="fas fa-phone mr-1"></i> 一键拨打
-            </a>
-            <a href="booking.html" class="border border-white hover:bg-white/10 text-white font-bold py-2 rounded-lg text-center">
-                预约体验
-            </a>
-        </div>
-    </div>
-
-    <script>
-        const menuBtn = document.getElementById('menuBtn');
-        const mobileMenu = document.getElementById('mobileMenu');
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        const menuLinks = mobileMenu.querySelectorAll('a');
-        menuLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-    </script>
-</body>
-</html>
+<body class="bg-paper text-text font-sans pb-24 md:pb-0">
+<header class="fixed w-full top-0 z-50 bg-ink/95 text-white"><div class="container mx-auto px-4 py-3 flex justify-between items-center"><a href="index.html" class="text-2xl font-bold">朝夕学堂</a><nav aria-label="主导航" class="hidden md:flex space-x-8"><a href="index.html" class="hover:text-red transition-colors">首页</a>
+<a href="courses.html" class="hover:text-red transition-colors">学习体系</a>
+<a href="materials.html" class="hover:text-red transition-colors">字帖与材料</a>
+<a href="about.html" class="hover:text-red transition-colors">关于老师</a>
+<a href="contact.html" class="hover:text-red transition-colors">联系我们</a></nav><button id="menuBtn" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="mobileMenu" class="md:hidden text-2xl"><i class="fas fa-bars"></i></button></div><div id="mobileMenu" class="hidden md:hidden bg-ink"><nav aria-label="移动导航" class="container mx-auto px-4 py-2 flex flex-col space-y-3"><a href="index.html" class="py-2 hover:text-red transition-colors">首页</a>
+<a href="courses.html" class="py-2 hover:text-red transition-colors">学习体系</a>
+<a href="materials.html" class="py-2 hover:text-red transition-colors">字帖与材料</a>
+<a href="about.html" class="py-2 hover:text-red transition-colors">关于老师</a>
+<a href="contact.html" class="py-2 hover:text-red transition-colors">联系我们</a></nav></div></header><main class="pt-24 md:pt-32"><section class="bg-ink text-white py-12 md:py-16"><div class="container mx-auto px-4 flex flex-col-reverse md:flex-row items-center md:justify-between gap-8 md:gap-12"><div class="max-w-3xl w-full"><h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">朝夕学堂<br>书法学习与练习指导</h1><p class="text-lg leading-relaxed text-white/80">到店学习、成人自主练习、家长陪伴孩子练习：找到适合自己的学习方式。</p></div><div class="brand-panel"><img src="assets/images/zhaoxi-white-logo.png" alt="朝夕学堂白字品牌标志" width="2716" height="2190" class="brand-primary" fetchpriority="high"></div></div></section><section class="py-12 bg-white"><div class="container mx-auto px-4"><h2 class="text-3xl font-bold text-ink mb-8">选择你的学习入口</h2><div class="grid grid-cols-1 md:grid-cols-3 gap-8"><article class="bg-paper p-8 rounded-lg shadow-md"><h2 class="text-2xl font-bold text-ink mb-4">线下工作室</h2><p class="text-light leading-relaxed">上海浦东到店学习，现场观察、纠正与指导。启蒙、初级、中级、高级四阶硬笔课程。<a href="offline.html" class="inline-block bg-red hover:bg-red/90 text-white py-3 px-6 rounded-lg font-bold my-4">了解线下课程与预约</a></p></article><article class="bg-paper p-8 rounded-lg shadow-md"><h2 class="text-2xl font-bold text-ink mb-4">成人五体八法</h2><p class="text-light leading-relaxed">从笔法入门到字帖临写，结合学习材料、陪跑、课后点评与答疑指导。<a href="adult.html" class="inline-block bg-red hover:bg-red/90 text-white py-3 px-6 rounded-lg font-bold my-4">了解成人学习路径</a></p></article><article class="bg-paper p-8 rounded-lg shadow-md"><h2 class="text-2xl font-bold text-ink mb-4">少儿家庭陪跑</h2><p class="text-light leading-relaxed">家长带孩子练习，老师提供练习方向、点评与答疑指导。<a href="family.html" class="inline-block bg-red hover:bg-red/90 text-white py-3 px-6 rounded-lg font-bold my-4">了解家庭带练方案</a></p></article></div></div></section><section class="py-12 bg-white"><div class="container mx-auto px-4"><h2 class="text-3xl font-bold text-ink mb-8">先了解，再选择</h2><div class="flex flex-col md:flex-row items-center gap-8"><div><p class="text-lg">成人笔法入门讲义与录播已完成；纸质字帖第一册已印好，可独立销售。线上陪跑的价格与服务规格待定，当前请先咨询方案。</p><a href="materials.html" class="inline-block bg-red hover:bg-red/90 text-white py-3 px-6 rounded-lg font-bold my-4">了解纸质字帖</a><a href="contact.html" class="inline-block bg-red hover:bg-red/90 text-white py-3 px-6 rounded-lg font-bold my-4">咨询学习方案</a></div></div></div></section></main><footer class="bg-ink text-white py-8"><div class="container mx-auto px-4 text-center"><div class="footer-brands"><img src="assets/images/zhaoxi-white-logo.png" alt="朝夕学堂" width="2716" height="2190" class="footer-wordmark" loading="lazy"><img src="assets/images/朝夕logo彩色透明底带R标.png" alt="朝夕学堂彩色辅助标识" width="945" height="945" class="brand-secondary" loading="lazy"></div><p class="font-bold text-xl mb-2">朝夕学堂 · 书法学习与练习指导</p><p class="text-gray-300 mb-4">线下工作室 / 成人五体八法 / 少儿家庭陪跑</p><p>上海市浦东新区远东大厦（第一八佰伴旁）</p><p class="my-4"><a href="tel:15300542701">咨询电话：15300542701</a> · <a href="contact.html">微信与社交平台二维码</a></p><p>© 朝夕学堂 版权所有</p></div></footer><div class="fixed bottom-0 left-0 w-full md:hidden bg-ink text-white py-3 z-40"><div class="grid grid-cols-2 gap-2 px-4"><a href="tel:15300542701" class="bg-red font-bold py-2 rounded-lg text-center">电话咨询</a><a href="contact.html" class="border border-white font-bold py-2 rounded-lg text-center">咨询学习方案</a></div></div><script>const menuBtn=document.getElementById('menuBtn');const mobileMenu=document.getElementById('mobileMenu');menuBtn.addEventListener('click',()=>{const hidden=mobileMenu.classList.toggle('hidden');menuBtn.setAttribute('aria-expanded',String(!hidden));});mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.classList.add('hidden');menuBtn.setAttribute('aria-expanded','false');}));</script></body></html>
